@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pari Chauhan · Software Engineer</title>
+  <meta name="description" content="Portfolio of Pari Chauhan, Computer Science graduate and software engineer." />
+
+  <!-- Apply saved / system theme before paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", dark ? "dark" : "light");
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#about" class="logo">Pari Chauhan</a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+          <!-- moon -->
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <!-- sun -->
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ ABOUT / HERO ============ -->
+    <section id="about" class="hero container">
+      <div class="avatar">
+        <!-- Put your photo at images/profile.jpg — initials show until then -->
+        <img src="images/profile.jpg" alt="Portrait of Pari Chauhan" onerror="this.remove()" />
+        <span class="avatar-fallback" aria-hidden="true">PC</span>
+      </div>
+
+      <h1 class="hero-name">Pari Chauhan</h1>
+      <p class="hero-role">Software Engineer</p>
+
+      <div class="hero-bio">
+        <p>
+          Hi! I'm Pari, an honours Computer Science graduate from Trent University and a full-stack
+          developer who works mainly in Python. I'm most interested in financial technology and
+          eco-technology, and outside of coding I enjoy volunteering and entrepreneurship. I'm
+          currently looking for new-grad software engineering roles where I can keep learning and
+          build useful products.
+        </p>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+        <a class="btn btn-outline" href="resume.pdf" download="Pari_Chauhan_Resume.pdf">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+          Download
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a class="social" href="https://www.linkedin.com/in/parichauhan07/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a class="social" href="https://github.com/Pillu17" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="social" href="mailto:parichauhan7707@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section container">
+      <h2 class="section-title">Experience</h2>
+
+      <ol class="timeline">
+        <li class="job reveal">
+          <div class="job-head">
+            <div>
+              <h3>Student Software Engineer</h3>
+              <p class="job-org">U-Links Centre for Community Based Research · Internship</p>
+            </div>
+            <p class="job-meta">Sep 2025 – May 2026<br />Peterborough, ON · Hybrid</p>
+          </div>
+          <ul class="job-points">
+            <li>Developed a full-stack water-quality data viewer using Python, Flask, SQLite, JavaScript, HTML/CSS, and Matplotlib, supporting data from 600+ lakes and 50+ communities.</li>
+            <li>Collaborated in a 5-person development team and participated in weekly stakeholder meetings to gather feedback, resolve technical issues, and plan features.</li>
+            <li>Standardized lake datasets and restructured the SQLite database schema to improve data accuracy and cross-lake comparisons.</li>
+            <li>Redesigned frontend filtering and debugged data-pipeline issues, reducing approximately 80% of visualization errors, while implementing automated testing with PyTest and GitHub Actions.</li>
+          </ul>
+          <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>JavaScript</li><li>PyTest</li><li>GitHub Actions</li></ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <div>
+              <h3>Co-President</h3>
+              <p class="job-org">Enactus Trent</p>
+            </div>
+            <p class="job-meta">Jun 2022 – May 2025<br />Peterborough, ON · On-site</p>
+          </div>
+          <ul class="job-points">
+            <li>Grew Enactus Trent from 4 to 24 members, leading recruitment, onboarding, and team development.</li>
+            <li>Led Project ReGen for 1.5 years, repurposing waste materials into useful products to reduce landfill waste.</li>
+            <li>Presented at 6 regional and national competitions, earning 2nd place in our bracket at Enactus Nationals 2024.</li>
+            <li>Managed $15,000+ in funding with the VP of Finance while leading sponsor, faculty, and member outreach.</li>
+            <li>Oversaw Events and Marketing, using engagement data to improve initiatives and grow social media from 0 to 400+ followers.</li>
+          </ul>
+          <ul class="tags"><li>Team Leadership</li><li>Social Media Marketing</li></ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <div>
+              <h3>Summer Intern</h3>
+              <p class="job-org">Uplinq Financial Technologies · Internship</p>
+            </div>
+            <p class="job-meta">Jul 2023 – Aug 2023<br />Toronto, ON · Remote</p>
+          </div>
+          <ul class="job-points">
+            <li>Designed and evaluated internal testing frameworks, reducing tool evaluation cycles through structured benchmarking of Mayhem and Grafana k6.</li>
+            <li>Automated API testing pipelines using GitHub Actions to improve CI reliability and pre-merge defect detection.</li>
+            <li>Standardized OpenAPI specifications, improving internal developer onboarding and reducing undocumented edge cases.</li>
+            <li>Documented CI/CD workflows and collaborated with engineering leadership on reliability and deployment practices.</li>
+          </ul>
+          <ul class="tags"><li>GitHub Actions</li><li>OpenAPI</li><li>Grafana k6</li><li>CI/CD</li></ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <div>
+              <h3>Events Director</h3>
+              <p class="job-org">Enactus Trent</p>
+            </div>
+            <p class="job-meta">Oct 2021 – May 2022<br />Peterborough, ON · On-site</p>
+          </div>
+          <ul class="job-points">
+            <li>Planned and coordinated student events, fundraising initiatives, and community activities.</li>
+            <li>Supported event promotion, social media marketing, logistics, and collaboration with team members and partners.</li>
+          </ul>
+          <ul class="tags"><li>Event Planning</li><li>Social Media Marketing</li></ul>
+        </li>
+
+        <li class="job reveal">
+          <div class="job-head">
+            <div>
+              <h3>Student Volunteer</h3>
+              <p class="job-org">Toronto District School Board · On-Call</p>
+            </div>
+            <p class="job-meta">Sep 2017 – Aug 2019<br />Toronto, ON · On-site</p>
+          </div>
+          <ul class="job-points">
+            <li>Supported teachers and students during classroom, functional, sensory, and play-based activities for students with diverse and complex needs.</li>
+            <li>Assisted with student engagement, independence, and communication, including the use of AAC tools such as Proloquo2Go and PECS.</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section container">
+      <h2 class="section-title">Projects</h2>
+
+      <div class="project-grid">
+        <article class="card card-featured reveal">
+          <a class="card-thumb" href="https://flask-data-viewer-ulinks.onrender.com/" target="_blank" rel="noopener" aria-label="Open the Water-Quality Data Viewer">
+            <img src="images/water-viewer.jpg" alt="Home page of the Water-Quality Data Viewer: 'Monitor and Visualize Water Quality' over a lake photo" loading="lazy" />
+          </a>
+          <div class="card-body">
+            <h3>Water-Quality Data Viewer</h3>
+            <p>
+              A full-stack web app built with U-Links for exploring water-quality data from 600+ lakes
+              across 50+ communities. Users can filter by lake and measurement, compare lakes side by
+              side, and generate charts on the fly.
+            </p>
+            <ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>JavaScript</li><li>Matplotlib</li><li>PyTest</li></ul>
+            <div class="card-links">
+              <a href="https://flask-data-viewer-ulinks.onrender.com/" target="_blank" rel="noopener">Live demo →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section container contact">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-lead">
+        I'm currently open to new-grad software engineering roles. The best way to reach me is by email —
+        I'll get back to you as soon as I can.
+      </p>
+      <a class="btn btn-primary btn-lg" href="mailto:parichauhan7707@gmail.com">parichauhan7707@gmail.com</a>
+      <div class="contact-socials">
+        <a class="social" href="https://www.linkedin.com/in/parichauhan07/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a class="social" href="https://github.com/Pillu17" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="filled"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+        </a>
+        <a class="social" href="mailto:parichauhan7707@gmail.com" aria-label="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Pari Chauhan</div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
