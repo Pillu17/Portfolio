@@ -160,19 +160,19 @@ h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding-top: 72px;
+  padding-top: 32px;
   padding-bottom: 88px;
 }
 
 .avatar {
   position: relative;
-  width: 168px;
-  height: 168px;
+  width: 220px;
+  height: 220px;
   border-radius: 50%;
   overflow: hidden;
   background: var(--bg-alt);
   border: 1px solid var(--border);
-  margin-bottom: 28px;
+  margin-bottom: 18px;
   display: grid;
   place-items: center;
 }
@@ -191,9 +191,9 @@ h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
   letter-spacing: -0.03em;
 }
 
-.hero-name { font-size: clamp(2.25rem, 6vw, 3.5rem); font-weight: 700; }
+.hero-name { font-size: clamp(2.125rem, 5.5vw, 3.25rem); font-weight: 700; }
 .hero-role { margin: 10px 0 0; color: var(--muted); font-size: 1.05rem; }
-.hero-bio { max-width: 620px; margin: 24px 0 0; color: var(--muted); }
+.hero-bio { max-width: 620px; margin: 18px 0 0; color: var(--muted); font-size: 0.9375rem; }
 .hero-bio p { margin: 0 0 14px; }
 .hero-bio p:last-child { margin-bottom: 0; }
 
@@ -203,7 +203,7 @@ h1, h2, h3 { line-height: 1.2; margin: 0; letter-spacing: -0.02em; }
   justify-content: center;
   align-items: center;
   gap: 12px;
-  margin-top: 32px;
+  margin-top: 24px;
 }
 
 .hero-socials {
@@ -457,7 +457,7 @@ a.card-thumb:hover img { transform: scale(1.03); }
   .nav-links a { padding: 12px; font-size: 1rem; }
 
   .hero { padding-top: 48px; padding-bottom: 64px; }
-  .avatar { width: 136px; height: 136px; }
+  .avatar { width: 176px; height: 176px; }
 
   .section { padding-top: 48px; padding-bottom: 48px; }
 
