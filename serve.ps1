@@ -18,7 +18,7 @@ try {
     $ctx = $listener.GetContext()
     $res = $ctx.Response
     $path = [Uri]::UnescapeDataString($ctx.Request.Url.AbsolutePath).TrimStart("/")
-    if ($path -eq "") { $path = "portfolio.html" }
+    if ($path -eq "") { $path = "index.html" }
     $file = [IO.Path]::GetFullPath((Join-Path $root $path))
 
     if ($file.StartsWith($root) -and (Test-Path $file -PathType Leaf)) {
